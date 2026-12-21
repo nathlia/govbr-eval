@@ -1,8 +1,7 @@
 # govbr-eval
 
 Este repositório reúne os procedimentos da avaliação experimental do Trabalho de Conclusão de Curso
-"Um Framework de Validação de Interfaces Baseado em Agentes de IA e Protocolo MCP", de Nathalia
-Feltrin Fernandes (Curso de Sistemas para Internet, UFSM, 2026). O servidor MCP avaliado está em
+"Um Framework de Validação de Interfaces Baseado em Agentes de IA e Protocolo MCP" (Curso de Sistemas para Internet, UFSM, 2026). O servidor MCP avaliado está em
 [govbr-ds-validator](https://github.com/nathlia/govbr-ds-validator). As execuções, os julgamentos e as
 tabelas de resultado estão em [govbr-resultados](https://github.com/nathlia/govbr-resultados). As
 listas de defeitos conhecidos ficam aqui, longe das páginas auditadas e do servidor, para que nem o
